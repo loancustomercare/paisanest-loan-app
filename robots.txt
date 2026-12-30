@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://loancustomercare.github.io/paisanest-loan-app/sitemap.xml
