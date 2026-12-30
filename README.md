@@ -1,6 +1,6 @@
 # PaisaNest Loan App — Customer Care & Safety Guide
 
-An independent informational resource helping borrowers verify **PaisaNest** lender details reported in the RBI public Digital Lending Apps (DLA) directory, find verified contact channels, and review repayment procedures before sharing personal documents.
+An informational resource helping borrowers verify **PaisaNest** lender details reported in the RBI public Digital Lending Apps (DLA) directory, find verified contact channels, and review repayment procedures before sharing personal documents.
 
 ## Live Pages
 
