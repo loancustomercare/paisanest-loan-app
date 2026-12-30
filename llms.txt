@@ -1,0 +1,21 @@
+
+---
+
+### 2. `llms.txt`
+```markdown
+# PaisaNest Loan App Customer Care & Safety Guide
+
+> Informational guide providing RBI Digital Lending Apps (DLA) directory reference details, NBFC lending partner contacts, customer enquiry guidance, and loan repayment instructions for PaisaNest users.
+
+## Core Pages
+
+- [Main Guide & Customer Care](https://loancustomercare.github.io/paisanest-loan-app/): Covers PaisaNest loan app safety check, RBI DLA directory filings (Seven Eleven Leasing & Finance Ltd. and Sino Credits and Leasing Ltd.), helpline number (7667142217), and the 3-step complaint escalation route via the RBI CMS portal.
+- [Contact & Enquiry Guide](https://loancustomercare.github.io/paisanest-loan-app/contact.html): Lists verified communication channels, grievance officer emails/phones, customer query submission steps, and feedback guidelines.
+- [Loan Repayment Guide](https://loancustomercare.github.io/paisanest-loan-app/repayment.html): Explains the EMI repayment procedure, payment methods, receipt confirmation, early repayment/closure terms, and links to the online repayment portal.
+
+## External References
+
+- [Online Repayment Portal](https://loanrepaymentapp.github.io/LoanAppPayment/): Direct portal link referenced on the repayment guide page.
+- [RBI Complaint Management System (CMS)](https://cms.rbi.org.in/): Official RBI portal for escalating unresolved lender grievances after 30 days.
+- [Seven Eleven Leasing & Finance Ltd.](https://www.sevenelevenfinance.com/): Website for NBFC Partner 01 (Grievance: info@sevenelevenfinance.com | 8796545440).
+- [Sino Credits and Leasing Ltd.](https://sinocredits.in/): Website for NBFC Partner 02 (Grievance: info@sinocredits.in | 8796454540).
